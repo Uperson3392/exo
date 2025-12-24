@@ -1,3 +1,5 @@
+该项目为可以通过集群方式实现AI算力项目
+
 <div align="center">
 
 <picture>
